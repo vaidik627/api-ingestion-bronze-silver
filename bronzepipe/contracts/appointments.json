@@ -1,0 +1,13 @@
+{
+  "table": "appointments",
+  "primary_key": "id",
+  "updated_at_column": "updated_at",
+  "columns": {
+    "id":         {"type": "str", "required": true},
+    "patient_id": {"type": "str", "required": true},
+    "status":     {"type": "str", "required": true, "allowed": ["booked", "attended", "cancelled"]},
+    "starts_at":  {"type": "timestamp", "required": true},
+    "fee":        {"type": "float", "required": false, "min": 0},
+    "updated_at": {"type": "timestamp", "required": true}
+  }
+}
